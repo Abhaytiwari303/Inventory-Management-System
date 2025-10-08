@@ -1,0 +1,9 @@
+=== Invoice #1 ===
+Customer: Abhay Tiwari
+Date: 08-10-2025 20:00:42
+
+Items:
+Laptop | Qty: 2 | Price: 110000.00
+
+----------------------
+TOTAL: 110000.00
